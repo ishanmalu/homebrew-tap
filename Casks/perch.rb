@@ -2,8 +2,7 @@ cask "perch" do
   version "1.10.2"
   sha256 "ed29be3ceed7fcf0a4ccd8dce1342a9459c2da1a312ab7b15c28aafeb0c930d6"
 
-  url "https://github.com/ishanmalu/Perch/releases/download/v#{version}/Perch-#{version}.dmg",
-      verified: "github.com/ishanmalu/Perch/"
+  url "https://github.com/ishanmalu/Perch/releases/download/v#{version}/Perch-#{version}.dmg"
   name "Perch"
   desc "Menu bar utility for window tiling, clipboard history, and system tools"
   homepage "https://perch.ishanmalu.dev/"
