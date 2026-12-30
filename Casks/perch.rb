@@ -1,6 +1,6 @@
 cask "perch" do
-  version "1.10.2"
-  sha256 "ed29be3ceed7fcf0a4ccd8dce1342a9459c2da1a312ab7b15c28aafeb0c930d6"
+  version "1.11.0"
+  sha256 "7f86701cde1fa6bec88c36cce8b09b20a890bbdb3d292b8741688dc3eeb9a2ef"
 
   url "https://github.com/ishanmalu/Perch/releases/download/v#{version}/Perch-#{version}.dmg"
   name "Perch"
@@ -33,16 +33,6 @@ cask "perch" do
       ]
 
   caveats <<~EOS
-    Perch is signed with its own certificate but not notarized, which needs a
-    paid Apple Developer account. macOS therefore quarantines the download and
-    refuses the first launch. Clear the flag:
-
-      xattr -dr com.apple.quarantine "#{appdir}/Perch.app"
-
-    Without a terminal: open Perch, dismiss the warning, then System Settings ->
-    Privacy & Security -> Open Anyway. On macOS 15 and later, Control-clicking
-    the app no longer offers this.
-
     Window management, the switcher and the cleaning modes need permission
     under System Settings -> Privacy & Security. The page is "Accessibility"
     up to macOS 26 and "System & App Protection Override" from macOS 27.3.
