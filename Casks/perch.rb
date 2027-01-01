@@ -1,6 +1,6 @@
 cask "perch" do
-  version "1.12.1"
-  sha256 "5aabf469b5b03d8f3c86688f353f25df881d594ddd1bf094eb039b65a497414d"
+  version "1.12.2"
+  sha256 "c78894c0789178e93c70bf445a242c39b5b01b669bd227e49973b49be3bd3488"
 
   url "https://github.com/ishanmalu/Perch/releases/download/v#{version}/Perch-#{version}.dmg"
   name "Perch"

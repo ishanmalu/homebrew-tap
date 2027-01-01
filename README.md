@@ -11,4 +11,4 @@ brew install --cask perch
 
 Homebrew asks you to trust any tap that isn't its own. To update later, run `brew upgrade --cask perch`.
 
-Source and issues: [ishanmalu/Perch](https://github.com/ishanmalu/Perch).
+Help and issues: [ishanmalu/Perch](https://github.com/ishanmalu/Perch).
